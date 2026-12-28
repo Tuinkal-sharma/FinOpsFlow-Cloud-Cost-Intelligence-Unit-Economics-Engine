@@ -22,7 +22,7 @@ flowchart LR
 Python, DuckDB, dbt, Apache Superset, scikit-learn (Isolation Forest)
 
 ## Dataset
-All data is **synthetic**, created by `generate_data.py` (90 days, July to September 2026).
+All data is **synthetic**, created by `generate_data.py` .
 
 | File | Contents |
 |---|---|
