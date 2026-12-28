@@ -41,12 +41,6 @@ python normalize.py
 
 The output uses a subset of FOCUS 1.0 columns.
 
-## Progress
-- [ ] Week 1: billing ingestion and DuckDB setup
-- [ ] Week 2: FOCUS normalization and dbt models
-- [ ] Mid review: schema audit and 10 million row speed test
-- [ ] Week 3: unit economics and dashboard
-- [ ] Week 4: anomaly detection, webhook and Sankey diagram
 
 ## Author
 Tuinkal Sharma ([GitHub](https://github.com/Tuinkal-sharma))
