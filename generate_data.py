@@ -8,7 +8,8 @@ import duckdb
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--rows", type=int, default=1_000_000, help="total billing rows")
-args = parser.parse_args()
+# Use parse_known_args() to prevent Jupyter notebook arguments from crashing the script
+args, _ = parser.parse_known_args()
 
 os.makedirs("data/raw", exist_ok=True)
 con = duckdb.connect()
