@@ -19,7 +19,7 @@ flowchart LR
 ```
 
 ## Tech stack
-Python, DuckDB, dbt, Apache Superset, scikit-learn (Isolation Forest)
+Python, DuckDB, dbt, Apache Superset, scikit-learn.
 
 ## Dataset
 All data is **synthetic**.
